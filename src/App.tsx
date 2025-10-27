@@ -5,7 +5,7 @@ import { RoutesWithNotFound } from "./utilities";
 import { Suspense, lazy } from "react";
 import { Provider } from "react-redux";
 import store from "./redux/store";
-import { Logout } from "./components/Logout";
+//import { Logout } from "./components/Logout";
 import { RoleGuard } from "./guards";
 import { Dashboard } from "./pages/Private";
 import "./App.css";
@@ -19,7 +19,6 @@ function App() {
       <Suspense fallback={<div>Loading...</div>}>
         <Provider store={store}>
           <BrowserRouter>
-            <Logout />
             <RoutesWithNotFound>
               <Route
                 path="/"
